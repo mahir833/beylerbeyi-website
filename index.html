@@ -277,6 +277,63 @@
   </div>
 </section>
 
+<!-- INTERACTIVE 3D DRINKS -->
+<section class="drinks3d" id="drinks3d">
+  <div class="section-head reveal" data-reveal="up">
+    <p class="eyebrow center">Tap to explore</p>
+    <h2 class="center">Pick a drink, watch it come to life</h2>
+    <p class="section-sub center">A little 3D magic, right in your browser — press any card below.</p>
+  </div>
+
+  <div class="d3-wrap reveal" data-reveal="up" id="d3Wrap">
+    <div class="d3-stage" id="d3Stage">
+      <canvas id="d3Canvas"></canvas>
+      <div class="d3-stage-glow"></div>
+      <button class="d3-close" id="d3Close" aria-label="Close 3D view">✕</button>
+      <div class="d3-stage-label">
+        <h3 id="d3Name">Drink name</h3>
+        <p id="d3Desc">Description</p>
+      </div>
+      <p class="d3-hint">🖱️ drag to rotate</p>
+      <p class="d3-loading" id="d3Loading">Loading 3D…</p>
+    </div>
+
+    <div class="d3-grid" id="d3Grid">
+      <button class="d3-card" data-drink="latte" style="--c1:#caa06e; --c2:#3f2a1a;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/iced,latte?lock=101" alt="Iced Latte" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🥤</span></span></span>
+        <span class="d3-card-name">Iced Latte</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+      <button class="d3-card" data-drink="matcha" style="--c1:#8bbf5a; --c2:#e8536b;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/strawberry,matcha?lock=102" alt="Iced Strawberry Matcha" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🍵</span></span></span>
+        <span class="d3-card-name">Strawberry Matcha</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+      <button class="d3-card" data-drink="lemonade" style="--c1:#f2879a; --c2:#e8536b;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/pink,lemonade?lock=103" alt="Pink Lemonade" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🍋</span></span></span>
+        <span class="d3-card-name">Pink Lemonade</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+      <button class="d3-card" data-drink="bubbletea" style="--c1:#c9a074; --c2:#2b1810;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/bubble,tea?lock=104" alt="Bubble Tea Latte" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🧋</span></span></span>
+        <span class="d3-card-name">Bubble Tea Latte</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+      <button class="d3-card" data-drink="caramel" style="--c1:#c98a3f; --c2:#6b3a1a;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/salted,caramel?lock=105" alt="Iced Salted Caramel" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🍮</span></span></span>
+        <span class="d3-card-name">Iced Salted Caramel</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+      <button class="d3-card" data-drink="breakfast" style="--c1:#e0b980; --c2:#8a5a34;">
+        <span class="d3-card-photo"><img src="https://loremflickr.com/300/300/breakfast,board?lock=106" alt="Rich Breakfast Board" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();"><span class="fallback-content"><span class="gt-icon">🍳</span></span></span>
+        <span class="d3-card-name">Breakfast Board</span>
+        <span class="d3-card-cta">Press ▶</span>
+      </button>
+    </div>
+  </div>
+  <p class="d3-note reveal" data-reveal="up">Photos above are placeholders — swap in real shots any time and the 3D scenes stay the same.</p>
+</section>
+
 <!-- GALLERY -->
 <section class="gallery" id="gallery">
   <div class="section-head reveal" data-reveal="up">
@@ -406,5 +463,6 @@
 <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/drinks3d.js"></script>
 </body>
 </html>
