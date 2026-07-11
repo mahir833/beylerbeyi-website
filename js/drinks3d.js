@@ -365,6 +365,7 @@ if (canvas && wrap && grid) {
     }
 
     group.rotation.y = -0.4;
+    renderer.render(scene, camera);
   }
 
   function tween(delay, duration, onUpdate, onDone) {
@@ -436,10 +437,27 @@ if (canvas && wrap && grid) {
     canvas.addEventListener(evt, () => { isDragging = false; });
   });
 
+  const STAGE_MAX_HEIGHT = 600;
+  let stageCloseTimer = null;
+
+  // Sets the final opacity/max-height directly (CSS transition animates the
+  // change on its own, driven by the compositor — not requestAnimationFrame —
+  // so this stays correct even if rAF is delayed or throttled).
+  function animateStageBox(toOpen, onDone) {
+    if (stageCloseTimer) { clearTimeout(stageCloseTimer); stageCloseTimer = null; }
+    stage.style.opacity = toOpen ? '1' : '0';
+    stage.style.maxHeight = toOpen ? STAGE_MAX_HEIGHT + 'px' : '0px';
+    if (onDone) {
+      if (REDUCED_MOTION) onDone();
+      else stageCloseTimer = setTimeout(onDone, 500);
+    }
+  }
+
   function focusDrink(id) {
     const drink = DRINKS.find((d) => d.id === id);
     if (!drink) return;
 
+    const wasActive = wrap.classList.contains('is-active');
     wrap.classList.add('is-active');
     grid.querySelectorAll('.d3-card').forEach((card) => {
       card.classList.toggle('is-selected', card.dataset.drink === id);
@@ -451,22 +469,22 @@ if (canvas && wrap && grid) {
     disposeGroup(currentGroup);
     currentGroup = null;
 
-    requestAnimationFrame(() => {
-      resize();
-      buildScene(drink);
-      startLoop();
-      loadingEl.classList.add('hide');
-    });
+    if (!wasActive) animateStageBox(true);
+
+    resize();
+    buildScene(drink);
+    startLoop();
+    loadingEl.classList.add('hide');
   }
 
   function closeStage() {
-    wrap.classList.remove('is-active');
     grid.querySelectorAll('.d3-card').forEach((card) => card.classList.remove('is-selected'));
-    setTimeout(() => {
+    animateStageBox(false, () => {
+      wrap.classList.remove('is-active');
       stopLoop();
       disposeGroup(currentGroup);
       currentGroup = null;
-    }, 750);
+    });
   }
 
   grid.querySelectorAll('.d3-card').forEach((card) => {
