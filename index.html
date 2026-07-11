@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beylerbeyi — Cafe & Profiterol House</title>
+<meta name="description" content="Beylerbeyi Cafe & Profiterol House — handmade profiteroles, specialty coffee, and cozy vibes. Visit us or order online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Photo placeholders below are free stock images pulled by keyword (LoremFlickr) purely so the layout previews well.
+     Swap any img src with real photos whenever they're ready — no other changes needed. -->
+
+<div class="loader" id="loader">
+  <div class="loader-cup">☕</div>
+</div>
+
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav-logo"><img src="images/logo.jpg" alt="Beylerbeyi Profiterol logo" class="nav-logo-img"></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">Our Story</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#location">Visit Us</a>
+    <a href="#contact" class="nav-cta">Order Now</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-photo">
+    <img src="images/profiterol-tower-pour.jpg" alt="" loading="lazy">
+  </div>
+  <canvas class="hero-particles" id="heroParticles"></canvas>
+  <div class="hero-blob blob-1"></div>
+  <div class="hero-blob blob-2"></div>
+  <div class="hero-float float-1" data-speed="2">🍫</div>
+  <div class="hero-float float-2" data-speed="3">☕</div>
+  <div class="hero-float float-3" data-speed="1.5">🧁</div>
+  <div class="hero-float float-4" data-speed="2.5">🍩</div>
+  <div class="hero-float float-5" data-speed="1.8">✨</div>
+
+  <div class="hero-content">
+    <p class="hero-kicker reveal-up">Istanbul • Sarajevo • Est. 1995</p>
+    <h1 class="hero-title">
+      <span class="reveal-word">Profiteroles</span>
+      <span class="reveal-word">worth</span>
+      <span class="reveal-word highlight">crossing</span>
+      <span class="reveal-word">the</span>
+      <span class="reveal-word">Bosphorus</span>
+      <span class="reveal-word">for.</span>
+    </h1>
+    <p class="hero-sub reveal-up delay-1">Handmade profiteroles, specialty coffee, and a cozy corner in Beylerbeyi — made fresh, served with love, every single day.</p>
+    <div class="hero-actions reveal-up delay-2">
+      <a href="#menu" class="btn btn-primary">
+        <span>See the Menu</span>
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        <span>Order on WhatsApp</span>
+      </a>
+    </div>
+    <div class="hero-scroll reveal-up delay-3">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>FRESH DAILY ☕ HANDMADE PROFITEROLES 🍫 COZY CORNERS 🧁 ISTANBUL &amp; SARAJEVO ✨ FRESH DAILY ☕ HANDMADE PROFITEROLES 🍫 COZY CORNERS 🧁 ISTANBUL &amp; SARAJEVO ✨</span>
+    <span aria-hidden="true">FRESH DAILY ☕ HANDMADE PROFITEROLES 🍫 COZY CORNERS 🧁 ISTANBUL &amp; SARAJEVO ✨ FRESH DAILY ☕ HANDMADE PROFITEROLES 🍫 COZY CORNERS 🧁 ISTANBUL &amp; SARAJEVO ✨</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal" data-reveal="left">
+      <div class="photo-card tilt ph-1">
+        <img src="images/storefront.jpg" alt="Beylerbeyi Profiterol storefront" loading="lazy">
+      </div>
+      <div class="photo-card tilt ph-2">
+        <img src="images/profiterol-tower-1.jpg" alt="Profiterol tower dessert" loading="lazy">
+      </div>
+      <div class="about-badge">
+        <strong>2</strong>
+        <span>Sister Spots</span>
+      </div>
+    </div>
+    <div class="about-text reveal" data-reveal="right">
+      <p class="eyebrow">Our Story</p>
+      <h2>Two cities, one sweet obsession.</h2>
+      <p>It started with a simple idea: profiteroles should be an experience, not just a dessert. <strong>Astra Beylerbeyi Cafe</strong> brings that idea to life on the Istanbul shoreline, while <strong>Beylerbeyi Profiterol</strong> carries the same recipe and warmth to Bosnia &amp; Herzegovina.</p>
+      <p>Every batch is made fresh in-house — light choux pastry, silky cream, and a chocolate glaze that we just can't stop tinkering with. Pull up a chair, order a coffee, and let us spoil you a little.</p>
+      <div class="about-stats">
+        <div class="stat" data-count="15000">
+          <span class="stat-num">0</span><span class="stat-suffix">+</span>
+          <p>Profiteroles served</p>
+        </div>
+        <div class="stat" data-count="4.9" data-decimal="true">
+          <span class="stat-num">0</span><span class="stat-suffix">★</span>
+          <p>Average rating</p>
+        </div>
+        <div class="stat" data-count="2">
+          <span class="stat-num">0</span><span class="stat-suffix"></span>
+          <p>Locations &amp; growing</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="section-head reveal" data-reveal="up">
+    <p class="eyebrow center">What we're serving</p>
+    <h2 class="center">A menu built for sweet tooths</h2>
+  </div>
+
+  <div class="menu-tabs reveal" data-reveal="up">
+    <button class="tab-btn active" data-tab="profiterol">Profiterol &amp; Desserts</button>
+    <button class="tab-btn" data-tab="coffee">Coffee &amp; Drinks</button>
+  </div>
+
+  <div class="menu-panel active" id="panel-profiterol">
+    <div class="menu-grid">
+      <div class="menu-card tilt reveal" data-reveal="up">
+        <div class="menu-card-img">
+          <img src="images/profiterol-tower-pour.jpg" alt="Classic chocolate profiterol" loading="lazy">
+          <span class="menu-icon-badge">🍫</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Classic Chocolate Profiterol</h3>
+          <p>Our signature — vanilla cream, dark chocolate glaze.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="1">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/caramel,dessert?lock=4" alt="Caramel profiterol placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🍮</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Caramel Profiterol</h3>
+          <p>Salted caramel cream with a crunchy caramel shell.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="2">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/strawberry,dessert?lock=5" alt="Strawberry cream profiterol placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🍓</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Strawberry Cream Profiterol</h3>
+          <p>Fresh strawberry cream, white chocolate drizzle.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="3">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/pistachio,cake?lock=6" alt="Pistachio profiterol placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🌰</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Pistachio Profiterol</h3>
+          <p>Roasted pistachio cream, crushed nuts on top.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="4">
+        <div class="menu-card-img">
+          <img src="images/profiterol-tower-1.jpg" alt="Profiterol tower for sharing" loading="lazy">
+          <span class="menu-icon-badge">🎂</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Profiterol Tower (Sharing)</h3>
+          <p>A stacked tower built for the table — great for celebrations.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="5">
+        <div class="menu-card-img">
+          <img src="images/assorted-eclairs.jpg" alt="Seasonal assorted eclairs" loading="lazy">
+          <span class="menu-icon-badge">🧁</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Seasonal Special</h3>
+          <p>Ask us what's new — we rotate flavors every season.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-panel" id="panel-coffee">
+    <div class="menu-grid">
+      <div class="menu-card tilt reveal" data-reveal="up">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/turkish,coffee?lock=9" alt="Turkish coffee placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">☕</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Turkish Coffee</h3>
+          <p>Traditional, slow-brewed, served with a little something sweet.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="1">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/cappuccino,latte?lock=10" alt="Cappuccino placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🥛</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Cappuccino / Latte</h3>
+          <p>Silky microfoam, house-roasted beans.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="2">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/iced,coffee?lock=11" alt="Iced specialty coffee placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🧊</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Iced Specialty Coffee</h3>
+          <p>Cold brew, iced caramel macchiato, and more.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="3">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/tea,cup?lock=12" alt="Tea selection placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🍵</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Tea Selection</h3>
+          <p>Black, herbal, and Bosnian-style tea service.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="4">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/cocoa,chocolate?lock=13" alt="Hot chocolate placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🍫</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Hot Chocolate</h3>
+          <p>Rich and thick, topped with cream.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+      <div class="menu-card tilt reveal" data-reveal="up" data-delay="5">
+        <div class="menu-card-img">
+          <img src="https://loremflickr.com/500/320/juice,fruit?lock=14" alt="Fresh juices placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+          <span class="menu-icon-badge">🥤</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Fresh Juices &amp; Sodas</h3>
+          <p>Seasonal fruit juices and refreshers.</p>
+          <span class="price">Price TBD</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-head reveal" data-reveal="up">
+    <p class="eyebrow center">Follow along</p>
+    <h2 class="center">Straight from our Instagram</h2>
+    <p class="section-sub center">Tap a tile to visit our pages — real photos coming soon.</p>
+  </div>
+  <div class="gallery-grid">
+    <a class="gallery-tile tilt reveal" data-reveal="scale" href="https://www.instagram.com/astra_beylerbeyi_cafe/" target="_blank" rel="noopener" style="--hue:28;">
+      <img src="images/storefront.jpg" alt="Beylerbeyi Profiterol storefront" loading="lazy">
+      <span class="gt-overlay">@astra_beylerbeyi_cafe</span>
+    </a>
+    <a class="gallery-tile tilt reveal" data-reveal="scale" data-delay="1" href="https://www.instagram.com/beylerbeyi_profiterol_bih_/" target="_blank" rel="noopener" style="--hue:340;">
+      <img src="images/profiterol-tower-pour.jpg" alt="Chocolate pouring over profiterol tower" loading="lazy">
+      <span class="gt-overlay">@beylerbeyi_profiterol_bih_</span>
+    </a>
+    <a class="gallery-tile tilt reveal" data-reveal="scale" data-delay="2" href="https://www.instagram.com/astra_beylerbeyi_cafe/" target="_blank" rel="noopener" style="--hue:15;">
+      <img src="images/profiterol-tower-1.jpg" alt="Profiterol tower dessert" loading="lazy">
+      <span class="gt-overlay">@astra_beylerbeyi_cafe</span>
+    </a>
+    <a class="gallery-tile tilt reveal" data-reveal="scale" data-delay="3" href="https://www.instagram.com/beylerbeyi_profiterol_bih_/" target="_blank" rel="noopener" style="--hue:200;">
+      <img src="images/assorted-eclairs.jpg" alt="Assorted eclairs and profiteroles" loading="lazy">
+      <span class="gt-overlay">@beylerbeyi_profiterol_bih_</span>
+    </a>
+    <a class="gallery-tile tilt reveal" data-reveal="scale" data-delay="4" href="https://www.instagram.com/astra_beylerbeyi_cafe/" target="_blank" rel="noopener" style="--hue:45;">
+      <img src="https://loremflickr.com/500/500/coffeeshop,cozy?lock=24" alt="Cozy coffeeshop placeholder" loading="lazy" onerror="this.parentElement.classList.add('img-fallback'); this.remove();">
+      <span class="fallback-content"><span class="gt-icon">📷</span><span class="gt-text">Your Photo Here</span></span>
+      <span class="gt-overlay">@astra_beylerbeyi_cafe</span>
+    </a>
+    <a class="gallery-tile tilt reveal" data-reveal="scale" data-delay="5" href="https://www.instagram.com/beylerbeyi_profiterol_bih_/" target="_blank" rel="noopener" style="--hue:320;">
+      <img src="images/logo.jpg" alt="Beylerbeyi Profiterol logo" loading="lazy" class="gt-logo-tile">
+      <span class="gt-overlay">@beylerbeyi_profiterol_bih_</span>
+    </a>
+  </div>
+  <div class="gallery-links reveal" data-reveal="up">
+    <a href="https://www.instagram.com/astra_beylerbeyi_cafe/" target="_blank" rel="noopener" class="ig-pill">📸 @astra_beylerbeyi_cafe</a>
+    <a href="https://www.instagram.com/beylerbeyi_profiterol_bih_/" target="_blank" rel="noopener" class="ig-pill">📸 @beylerbeyi_profiterol_bih_</a>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="location-grid">
+    <div class="location-text reveal" data-reveal="left">
+      <p class="eyebrow">Visit Us</p>
+      <h2>Come say hi.</h2>
+      <div class="info-row">
+        <span class="info-icon">📍</span>
+        <div>
+          <strong>Astra Beylerbeyi Cafe</strong>
+          <p>[ Add address here — Beylerbeyi, Istanbul ]</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">📍</span>
+        <div>
+          <strong>Beylerbeyi Profiterol</strong>
+          <p>[ Add address here — Bosnia &amp; Herzegovina ]</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">🕒</span>
+        <div>
+          <strong>Opening Hours</strong>
+          <p>[ Add hours here — e.g. Mon–Sun, 09:00–23:00 ]</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">📞</span>
+        <div>
+          <strong>Phone / WhatsApp</strong>
+          <p>[ Add phone number here ]</p>
+        </div>
+      </div>
+    </div>
+    <div class="location-map reveal" data-reveal="right">
+      <div class="map-placeholder">
+        <span>🗺️</span>
+        <p>Map embed goes here<br>(drop in a Google Maps link once the address is confirmed)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section class="contact" id="contact">
+  <div class="contact-inner reveal" data-reveal="up">
+    <h2>Craving something sweet already?</h2>
+    <p>Reach out and we'll get your order or reservation sorted.</p>
+    <div class="contact-actions">
+      <a href="#" class="btn btn-primary btn-lg" id="whatsappBtn">💬 Order on WhatsApp</a>
+      <a href="#" class="btn btn-ghost btn-lg">📅 Reserve a Table</a>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+      </div>
+      <textarea placeholder="Tell us what you're craving..." rows="4" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-note">Note: hook this form up to an email service (e.g. Formspree) once you're ready to go live.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <a href="#home" class="nav-logo">Beylerbeyi<span class="dot">.</span></a>
+      <p>Cafe &amp; Profiterol House — Istanbul &amp; Sarajevo.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Visit Us</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/astra_beylerbeyi_cafe/" target="_blank" rel="noopener">Instagram — Astra Cafe</a>
+      <a href="https://www.instagram.com/beylerbeyi_profiterol_bih_/" target="_blank" rel="noopener">Instagram — Profiterol BiH</a>
+    </div>
+  </div>
+  <p class="footer-copy">© <span id="year"></span> Beylerbeyi Cafe &amp; Profiterol House. Made with 🍫 and a lot of coffee.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
